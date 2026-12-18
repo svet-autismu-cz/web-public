@@ -21,7 +21,7 @@
 
   <url>
     <loc>https://www.svetautismu.cz/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -42,7 +42,7 @@
 
   <url>
     <loc>https://www.svetautismu.cz/aktuality/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -71,6 +71,13 @@
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
+  <url>
+    <loc>https://www.svetautismu.cz/aktuality/pf-2027/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
   <url>
     <loc>https://www.svetautismu.cz/aktuality/kulaty-stul-2026-12-10/</loc>
     <lastmod>2026-12-18</lastmod>

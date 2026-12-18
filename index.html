@@ -381,6 +381,9 @@ img { max-width: 100%; height: auto; display: block; }
 .hero-news-card:hover { transform: translateY(-4px); box-shadow: 0 20px 48px rgba(0,0,0,0.35); }
 /* Karta má dva odkazy: hlavní část vede na článek, patička na přehled aktualit */
 .hero-news-main { display: block; color: inherit; }
+/* Volitelný obrázek nahoře v kartě „Poslední aktualita“ — přes celou šířku karty */
+.hero-news-image { display: block; margin: -28px -28px 20px; }
+.hero-news-image img { display: block; width: 100%; height: auto; aspect-ratio: 1200 / 630; object-fit: cover; }
 .hero-news-label {
   display: inline-flex;
   align-items: center;
@@ -715,6 +718,8 @@ section { padding: 72px 0; }
   display: flex; align-items: center; justify-content: center;
   font-size: 56px;
 }
+/* Volitelná fotka místo emoji v hlavní aktualitě sekce „Co se u nás děje“ */
+.news-featured-photo img { display: block; width: 100%; height: auto; aspect-ratio: 1200 / 630; object-fit: cover; }
 .news-featured-content { padding: 28px; }
 .news-date-badge {
   display: inline-block;
@@ -1215,16 +1220,17 @@ section { padding: 72px 0; }
     </div>
     <div class="hero-visual">
       <div class="hero-news-card">
-        <a href="aktuality/kulaty-stul-2026-12-10/" class="hero-news-main">
+        <a href="aktuality/pf-2027/" class="hero-news-main">
+          <span class="hero-news-image"><img src="assets/aktuality/pf-2027-karta.webp" alt="Novoroční přání s nápisem PF 2027 a mottem Ať každý může růst svým vlastním tempem" width="900" height="473"></span>
           <div class="hero-news-head">
             <div class="hero-news-label">
               <span class="hero-news-dot"></span> Poslední aktualita
             </div>
-            <div class="hero-news-date">18. 12. 2026</div>
+            <div class="hero-news-date">19. 12. 2026</div>
           </div>
-          <h3 class="hero-news-title">První odborný kulatý stůl k MKIP</h3>
-          <p class="hero-news-excerpt">V sídle NRZP ČR jsme se zástupci mateřských a základních škol, speciálně pedagogických center a rodiči diskutovali o tom, jak metoda MKIP funguje v praxi.</p>
-          <span class="hero-news-link">Číst článek →</span>
+          <h3 class="hero-news-title">PF 2027</h3>
+          <p class="hero-news-excerpt">Děkujeme rodinám, dětem, kolegům i partnerům za rok 2026. Do nového roku přejeme přijetí, podporu a porozumění — ať každý může růst svým vlastním tempem.</p>
+          <span class="hero-news-link">Zobrazit přání →</span>
         </a>
         <a href="aktuality/" class="hero-news-footer">
           <span>Další aktuality</span>
@@ -1431,30 +1437,30 @@ section { padding: 72px 0; }
       <h2 class="section-title">Co se u nás děje</h2>
     </div>
     <div class="news-layout">
-      <a href="aktuality/kulaty-stul-2026-12-10/" class="news-featured">
-        <div class="news-featured-image">🤝</div>
+      <a href="aktuality/pf-2027/" class="news-featured">
+        <div class="news-featured-photo"><img src="assets/aktuality/pf-2027-karta.webp" alt="Novoroční přání s nápisem PF 2027 a mottem Ať každý může růst svým vlastním tempem" width="900" height="473"></div>
         <div class="news-featured-content">
-          <span class="news-date-badge">18. 12. 2026</span>
-          <h3>První odborný kulatý stůl k MKIP</h3>
-          <p>Se zástupci škol, speciálně pedagogických center a rodiči jsme v NRZP ČR diskutovali o tom, jak metoda MKIP funguje v praxi.</p>
-          <span class="news-featured-link">Číst článek →</span>
+          <span class="news-date-badge">19. 12. 2026</span>
+          <h3>PF 2027</h3>
+          <p>Děkujeme za rok 2026 a do nového roku přejeme přijetí, podporu a porozumění — ať každý může růst svým vlastním tempem.</p>
+          <span class="news-featured-link">Zobrazit přání →</span>
         </div>
       </a>
       <div class="news-list">
+        <a href="aktuality/kulaty-stul-2026-12-10/" class="news-item">
+          <div class="news-item-img ni-1">🤝</div>
+          <div class="news-item-text">
+            <div class="news-item-date">18. 12. 2026</div>
+            <h4>První odborný kulatý stůl k MKIP</h4>
+            <p>Se školami, SPC a rodiči o metodě MKIP v praxi…</p>
+          </div>
+        </a>
         <a href="media/clanky/verejny-dopis-kozubovi/" class="news-item">
-          <div class="news-item-img ni-1">✉️</div>
+          <div class="news-item-img ni-2">✉️</div>
           <div class="news-item-text">
             <div class="news-item-date">23. 11. 2026</div>
             <h4>Veřejný dopis panu Kozubovi</h4>
             <p>Proč nejde jen o jeden nepovedený vtip…</p>
-          </div>
-        </a>
-        <a href="media/clanky/repska-sedmnactka-2026-11/" class="news-item">
-          <div class="news-item-img ni-2">📰</div>
-          <div class="news-item-text">
-            <div class="news-item-date">21. 11. 2026</div>
-            <h4>Napsali o nás v Řepské sedmnáctce — listopad 2026</h4>
-            <p>Podrobně o našem Centru Řepy…</p>
           </div>
         </a>
         <div style="text-align: right; margin-top: 8px;">
