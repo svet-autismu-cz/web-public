@@ -319,6 +319,8 @@ a.gallery-tile { text-decoration: none; }
   position: absolute; left: 0; right: 0; bottom: 0; padding: 22px 12px 10px;
   background: linear-gradient(transparent, rgba(0,0,0,0.55)); color: #fff; font-size: 12.5px; font-weight: 600; text-align: left;
 }
+/* Datum konání u alba s datem v názvu — vždy na samostatném řádku, bez závorek, menší */
+.gallery-tile span.cap .cap-date { display: block; margin-top: 2px; font-size: 11px; font-weight: 400; opacity: .85; }
 .gt-1 { background: linear-gradient(135deg,#4a90d9,#2d5a9e); }
 .gt-2 { background: linear-gradient(135deg,#7b5ea7,#9b59b6); }
 .gt-3 { background: linear-gradient(135deg,#2ecc71,#1abc9c); }
